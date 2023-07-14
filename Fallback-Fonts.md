@@ -1,8 +1,6 @@
-**🛑 THIS FEATURE IS NOT AVAILABLE YET !!!**
-
-Full Emoji coverage is provided with the built-in fonts. For additional characters, some system fonts will be used by
-the webview. Additional fonts can be added in the `wwwassets\fallback_fonts` folder. They are automatically loaded when
-the keyboard is shown again and used in alphabetical order.
+Full Emoji coverage is provided with the built-in fonts. For additional characters, some system fonts will be used by the webview.
+Additional fonts can be added in the `wwwassets\fallback_fonts` folder.
+They are automatically loaded when the keyboard is started or reloaded and used in alphabetical order.
 
 Some fonts with an extended Unicode coverage (choose the TTF/OTF variants):
 
