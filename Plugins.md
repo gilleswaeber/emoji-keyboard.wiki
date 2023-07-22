@@ -3,6 +3,9 @@
 The goal of plugins is to provide a way to extend the keyboard without having to recompile it.
 Plugin are described in JSON files.
 
+Existing plugins:
+- [Factorio Plugin](https://github.com/gilleswaeber/emoji-keyboard-factorio/releases/download/v1.0.0/factorio-plugin-1.1.87-en.zip), see also the [Emoji Keyboard Export](https://mods.factorio.com/mod/emoji-keyboard-export) mod for [Factorio](https://www.factorio.com/)
+
 Currently the features allow to:
 - add new boards
 - declare sprite maps
@@ -26,6 +29,7 @@ type SpriteMap = {
 	height: number,
 	cols: number;
 	rows: number;
+	padding?: number;
 	index: Record<string, { row: number, col: number }>
 }
 ```
