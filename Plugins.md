@@ -5,6 +5,7 @@ Plugin are described in JSON files.
 
 Existing plugins:
 - [Factorio Plugin](https://github.com/gilleswaeber/emoji-keyboard-factorio/releases/download/v1.0.0/factorio-plugin-1.1.87-en.zip) ([Emoji Keyboard Export](https://mods.factorio.com/mod/emoji-keyboard-export) mod for [Factorio](https://www.factorio.com/))
+- [Ninja Cat](https://github.com/gilleswaeber/emoji-keyboard/releases/download/v1.6/ninja-cat-plugin.zip) the 6 ninja cat emojis from the Windows 10 insider program
 
 Currently the features allow to:
 - add new boards
